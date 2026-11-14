@@ -28,5 +28,22 @@
       "type": "image/png",
       "purpose": "maskable"
     }
+  ],
+  "share_target": {
+    "action": "/add/",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  },
+  "shortcuts": [
+    {
+      "name": "Add holiday link",
+      "short_name": "Add link",
+      "url": "/add/",
+      "description": "Sort a shared holiday link into MSS"
+    }
   ]
 }

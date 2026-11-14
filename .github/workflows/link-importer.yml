@@ -1,0 +1,54 @@
+name: Link importer
+on:
+  push:
+    branches: [main]
+    paths: ['workers/importer/**', 'scripts/normalize-recurring-events.js', '.github/workflows/link-importer.yml']
+  pull_request:
+    paths: ['workers/importer/**', 'scripts/normalize-recurring-events.js', '.github/workflows/link-importer.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: workers/importer
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: workers/importer/package-lock.json
+      - run: npm ci
+      - run: npm test
+      - run: npm run check
+        env:
+          WRANGLER_SEND_METRICS: 'false'
+  deploy:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    needs: verify
+    runs-on: ubuntu-latest
+    concurrency: mss-importer-deploy
+    defaults:
+      run:
+        working-directory: workers/importer
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      IMPORT_GITHUB_TOKEN: ${{ secrets.IMPORT_GITHUB_TOKEN }}
+      IMPORT_ACCESS_TEAM_DOMAIN: ${{ vars.IMPORT_ACCESS_TEAM_DOMAIN }}
+      IMPORT_ACCESS_AUD: ${{ vars.IMPORT_ACCESS_AUD }}
+      WRANGLER_SEND_METRICS: 'false'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: workers/importer/package-lock.json
+      - run: npm ci
+      - run: node scripts/deploy.mjs
+      - name: Check readiness
+        run: curl --fail --silent --show-error https://import.castalia.institute/health

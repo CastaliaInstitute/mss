@@ -229,7 +229,7 @@ if (uidLines.length !== uniqueUids.size) {
 
 const oneOffGroups = new Map();
 for (const event of events) {
-  if (!event.summary || !event.date || event.recurrence) continue;
+  if (!event.summary || !event.date || event.recurrence || prop(event.block, 'X-MSS-ONE-OFF') === 'TRUE') continue;
   if (!oneOffGroups.has(event.summary)) oneOffGroups.set(event.summary, []);
   oneOffGroups.get(event.summary).push(event);
 }

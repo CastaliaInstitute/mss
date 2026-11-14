@@ -239,7 +239,7 @@ for (const [summary, group] of groups) {
   );
   const canonical = sorted[0];
 
-  if (ONE_OFF_NAME.has(summary) || /\banniversary\b/i.test(summary)) {
+  if (ONE_OFF_NAME.has(summary) || prop(canonical.block, 'X-MSS-ONE-OFF') === 'TRUE' || /\banniversary\b/i.test(summary)) {
     oneOffCount++;
     continue;
   }

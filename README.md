@@ -145,3 +145,15 @@ standalone display mode. An explicit `?kiosk=0` still opens the regular calendar
 
 Use Guided Access on the iPad to require a passcode to leave MSS. Camera and
 microphone permissions remain browser prompts; no configuration profile is needed.
+
+## Share links into MSS
+
+Open [`/add/`](https://mss.castalia.institute/add/) to receive a shared holiday
+link or find the iPhone **Add to MSS** Shortcut instructions. The manifest also
+registers an inbound share target on supporting Android browsers. iOS requires
+the Shortcut; installing the web app alone does not register a share destination.
+The protected AI importer and publishing setup are described in
+[workers/importer/README.md](workers/importer/README.md). It sorts dated outings
+or attaches recipes, films, and traditions to existing holidays. Public importing
+stays disabled until deployment credentials, sign-in, and actual publishing have
+been verified.

@@ -4005,6 +4005,7 @@ const App: React.FC = () => {
               <h1 className="christmas-title text-2xl font-bold text-green-800">
                 Maybe Something Seasonal
               </h1>
+              <a href={`${getBaseUrl().replace(/\/$/, "")}/add/`} className="recipe-link text-sm font-semibold" aria-label="Add holiday link">+ Link</a>
               {(cameraActive || personDetected) && (
                 <div
                   className="flex items-center gap-2"
@@ -4756,6 +4757,7 @@ const App: React.FC = () => {
             </div>
           </div>
       </div>
+      <a href={`${getBaseUrl().replace(/\/$/, "")}/add/`} className="fixed bottom-3 left-3 z-[90] rounded-full bg-green-800 px-4 py-2 text-sm font-semibold text-white shadow">Add holiday link</a>
       {eventDialog}
       {todayOverlay}
       <button

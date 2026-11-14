@@ -14,6 +14,7 @@ const PRECACHE = ["/kiosk/", "/", "/index.html", "/mss-events.html", "/MSS.ics"]
 
 const isFreshFirst = (url) =>
   url.pathname === "/" ||
+  url.pathname === "/add/" ||
   url.pathname.endsWith(".html") ||
   url.pathname.endsWith(".ics") ||
   url.pathname.endsWith(".json") ||
@@ -59,6 +60,7 @@ self.addEventListener("fetch", (event) => {
     return;
   }
   const url = new URL(request.url);
+  if (url.pathname === "/add/" && url.search) return;
   if (url.origin !== self.location.origin) {
     return;
   }

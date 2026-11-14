@@ -4,6 +4,18 @@ import legacy from '@vitejs/plugin-legacy'
 
 export default defineConfig({
   plugins: [
+    {
+      name: 'mss-add-link-route',
+      configureServer(server) {
+        server.middlewares.use((request, _response, next) => {
+          // Match the directory index behavior used by the production host.
+          if (/^\/add\/?(?:\?|$)/.test(request.url || '')) {
+            request.url = (request.url || '').replace(/^\/add\/?/, '/add/index.html');
+          }
+          next();
+        });
+      },
+    },
     react(),
     legacy({
       targets: ['iOS >= 9', 'Safari >= 9'],
