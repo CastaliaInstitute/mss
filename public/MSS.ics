@@ -1674,4 +1674,25 @@ CATEGORIES:celebration
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:christmas-vacation-after-thanksgiving@maybesomethingseasonal.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=FR;BYMONTHDAY=23,24,25,26,27,28,29
+SUMMARY:National Lampoon’s Christmas Vacation
+URL:https://watch.plex.tv/movie/christmas-vacation
+DESCRIPTION:Our annual family screening of National Lampoon’s Christma
+ s Vacation (1989) on the day after U.S. Thanksgiving. Thanksgiving is t
+ he fourth Thursday in November\, so our film day follows on Friday.\nWa
+ tch the Griswold family’s Christmas comedy\, directed by Jeremiah S.
+  Chechik and starring Chevy Chase and Beverly D’Angelo. Running time:
+  approximately 97 minutes.\nChoose our screening time and open the Plex
+  film page for current viewing options: https://watch.plex.tv/movie/chr
+ istmas-vacation\nIn 2026 this falls on November 27\, also our Hobbit Da
+ y.\n\nIcon: 🎬\nCategory: celebration
+CATEGORIES:celebration
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

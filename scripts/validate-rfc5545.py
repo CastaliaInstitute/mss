@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timezone, timedelta
 from pathlib import Path
 
 from icalendar import Calendar
@@ -32,6 +32,9 @@ def start_day(component):
 occurrences = {(str(event.get("SUMMARY", "")), start_day(event)) for event in expanded}
 
 expected = {
+    ("National Lampoon’s Christmas Vacation", date(2026, 11, 27)),
+    ("National Lampoon’s Christmas Vacation", date(2029, 11, 23)),
+    ("National Lampoon’s Christmas Vacation", date(2030, 11, 29)),
     ("Hobbit Day", date(2026, 11, 27)),
     ("Hobbit Day", date(2035, 11, 27)),
     ("Ice Skating at Acacia Park", date(2026, 11, 13)),
@@ -173,3 +176,12 @@ if len(hobbit) != 1 or hobbit[0].decoded("DTSTART") != date(2026, 11, 27):
     raise SystemExit("Expected one annual Hobbit Day beginning November 27, 2026")
 if "Rankin" not in str(hobbit[0].get("DESCRIPTION")):
     raise SystemExit("Hobbit Day must feature the Rankin/Bass adaptation")
+
+# Follow Thanksgiving, including years when the following Friday is not November's last.
+thanksgiving_days = {day for title, day in occurrences if title == "Thanksgiving Day (United States)"}
+vacation_days = {day for title, day in occurrences if title == "National Lampoon’s Christmas Vacation"}
+if not vacation_days or any(day - timedelta(days=1) not in thanksgiving_days for day in vacation_days):
+    raise SystemExit("Christmas Vacation must be the day immediately after Thanksgiving")
+vacation = [e for e in vevents if str(e.get("SUMMARY")) == "National Lampoon’s Christmas Vacation"]
+if len(vacation) != 1 or str(vacation[0].get("URL")) != "https://watch.plex.tv/movie/christmas-vacation":
+    raise SystemExit("Christmas Vacation must have one recurring entry linked to Plex")

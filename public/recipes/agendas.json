@@ -4164,5 +4164,25 @@
         "url": "https://en.wikipedia.org/wiki/The_Hobbit_(1977_film)"
       }
     ]
+  },
+  "National Lampoon’s Christmas Vacation": {
+    "slug": "christmas-vacation",
+    "title": "National Lampoon’s Christmas Vacation: Day After Thanksgiving",
+    "intro": "Our annual Christmas Vacation screening on the Friday immediately after U.S. Thanksgiving. In 2026, it shares November 27 with Hobbit Day.",
+    "schedule": [
+      {
+        "time": "Movie time · about 97 minutes",
+        "activity": "Watch National Lampoon’s Christmas Vacation (1989)",
+        "detail": "Choose our screening time and settle in for the Griswolds’ Christmas comedy. Use the Plex link below to find current viewing options.",
+        "recipes": []
+      }
+    ],
+    "closing": "Return to this movie tradition each year on the day after Thanksgiving.",
+    "resources": [
+      {
+        "label": "Christmas Vacation (1989) — Plex",
+        "url": "https://watch.plex.tv/movie/christmas-vacation"
+      }
+    ]
   }
 }
