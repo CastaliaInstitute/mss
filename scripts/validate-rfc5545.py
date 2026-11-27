@@ -32,6 +32,8 @@ def start_day(component):
 occurrences = {(str(event.get("SUMMARY", "")), start_day(event)) for event in expanded}
 
 expected = {
+    ("Hobbit Day", date(2026, 11, 27)),
+    ("Hobbit Day", date(2035, 11, 27)),
     ("Ice Skating at Acacia Park", date(2026, 11, 13)),
     ("Ice Skating at Acacia Park", date(2027, 11, 12)),
     ("Ice Skating at Acacia Park", date(2033, 11, 18)),
@@ -164,3 +166,10 @@ if moscow.decoded("DTSTART").isoformat() != "2026-11-29T15:00:00-07:00" or str(m
 for title, day in occurrences:
     if title == "Ice Skating at Acacia Park" and not (day.month == 11 and 12 <= day.day <= 18 and day.weekday() == 4):
         raise SystemExit("Acacia Park skating must be the first Friday after Martinmas")
+
+# The family's film day repeats on the anniversary of the 1977 telecast.
+hobbit = [e for e in vevents if str(e.get("SUMMARY")) == "Hobbit Day"]
+if len(hobbit) != 1 or hobbit[0].decoded("DTSTART") != date(2026, 11, 27):
+    raise SystemExit("Expected one annual Hobbit Day beginning November 27, 2026")
+if "Rankin" not in str(hobbit[0].get("DESCRIPTION")):
+    raise SystemExit("Hobbit Day must feature the Rankin/Bass adaptation")

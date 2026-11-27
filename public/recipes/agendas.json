@@ -4144,5 +4144,25 @@
         "url": "https://www.mychildsmuseum.org/events/EventDetail/day-of-the-dead"
       }
     ]
+  },
+  "Hobbit Day": {
+    "slug": "hobbit-day",
+    "title": "Hobbit Day: The Hobbit (1977)",
+    "intro": "Our family celebrates Hobbit Day every November 27 with the Rankin/Bass animated film, first broadcast on this date in 1977.",
+    "schedule": [
+      {
+        "time": "Film time · about 78 minutes",
+        "activity": "Watch The Hobbit (1977)",
+        "detail": "Choose our screening time and a viewing copy of the Rankin/Bass animated musical, directed by Arthur Rankin Jr. and Jules Bass. Settle in with tea and a favorite snack, and follow Bilbo’s journey from the Shire to the Lonely Mountain.",
+        "recipes": []
+      }
+    ],
+    "closing": "Return to the Shire together each November 27.",
+    "resources": [
+      {
+        "label": "The Hobbit (1977) — Rankin/Bass film information",
+        "url": "https://en.wikipedia.org/wiki/The_Hobbit_(1977_film)"
+      }
+    ]
   }
 }

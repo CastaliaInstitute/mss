@@ -1654,4 +1654,24 @@ CATEGORIES:cultural
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:hobbit-day@maybesomethingseasonal.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=27
+SUMMARY:Hobbit Day
+URL:https://en.wikipedia.org/wiki/The_Hobbit_(1977_film)
+DESCRIPTION:Our family’s annual Hobbit Day on November 27: watch The H
+ obbit (1977)\, the animated musical adventure produced and directed by
+  Arthur Rankin Jr. and Jules Bass.\nNovember 27 marks the anniversary o
+ f the film’s first NBC broadcast in 1977. Follow Bilbo Baggins\, Gand
+ alf\, and the dwarves on their journey to the Lonely Mountain.\nFilm ti
+ me: approximately 78 minutes. Choose our screening time and a viewing c
+ opy\, then settle in together with tea and a favorite snack.\n\nIcon:
+  🏡\nCategory: celebration
+CATEGORIES:celebration
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
