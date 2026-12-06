@@ -1695,4 +1695,20 @@ CATEGORIES:celebration
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:nestor-movie-night-feast-of-the-ass@maybesomethingseasonal.com
+DTSTAMP:20261206T233000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Watch Nestor\, the Long-Eared Christmas Donkey
+DESCRIPTION:Feast of the Ass movie night in the Reading Room. Rankin/Bass
+ 1977 stop-motion special\, narrated by Roger Miller. Nestor the outcast
+ donkey with overlong ears finds his destiny on the road to Bethlehem - a
+ fitting film companion to the medieval Feast of the Ass\, honouring the
+ humble beast that carried the Holy Family. Feast agenda: https://mss.ca
+ stalia.institute/agenda/feast-of-the-ass/
+CATEGORIES:cultural
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
 END:VCALENDAR
