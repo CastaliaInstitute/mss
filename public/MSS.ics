@@ -1711,4 +1711,54 @@ CATEGORIES:cultural
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
+BEGIN:VEVENT
+UID:watch-jack-frost-groundhog-day@maybesomethingseasonal.com
+DTSTAMP:20261207T003000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Watch Jack Frost (1979)
+DESCRIPTION:Groundhog Day movie night - Rankin/Bass 1979 stop-motion special\, narrated by Buddy Hackett as Pardon-Me Pete the groundhog. Jack Frost becomes human to help a knight win his lady love. A fitting watch for the day the groundhog rules the weather. Happy Groundhog Day!
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-rudolphs-shiny-new-year@maybesomethingseasonal.com
+DTSTAMP:20261207T003000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Watch Rudolph's Shiny New Year (1976)
+DESCRIPTION:New Year's Eve movie night - Rankin/Bass 1976 stop-motion special. Rudolph is called by Father Time to help the baby New Year (Happy) who is being chased by Aeon theTerrible. Narrated by Red Skelton. Ring in the new year with Rudolph and Father Time.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-twas-the-night-before-christmas@maybesomethingseasonal.com
+DTSTAMP:20261207T003000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Watch 'Twas the Night Before Christmas (1974)
+DESCRIPTION:Christmas Eve movie night - Rankin/Bass 1974 cel-animated special. When a town learns Santa has struck it off his delivery schedule over an insulting letter\, clockmaker Joshua Trundle and mouse-clever children must win back his favor. Starring Joel Grey.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-here-comes-peter-cottontail@maybesomethingseasonal.com
+DTSTAMP:20261207T003000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Watch Here Comes Peter Cottontail (1971)
+DESCRIPTION:Easter Sunday movie night - Rankin/Bass 1971 stop-motion special narrated by Fred Astaire. Peter Cottontail must deliver more eggs than Irontail to become Chief Easter Bunny\, traveling through time in a yestermorrow mobile. Easter 2027 date - update next year.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:easter-sunday@maybesomethingseasonal.com
+DTSTAMP:20261207T003000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Easter Sunday
+DESCRIPTION:Easter\, celebrating the Resurrection. Date moves each year (computed from the first Sunday after the first full moon after the spring equinox) - 2027 is March 28. Update this date annually. Categories of note in the calendar: Palm Sunday\, Passover\, Good Friday. Icon: 🐣 Category: religious
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
 END:VCALENDAR
