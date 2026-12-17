@@ -4184,5 +4184,35 @@
         "url": "https://watch.plex.tv/movie/christmas-vacation"
       }
     ]
+  },
+  "Wayeb": {
+    "slug": "wayeb",
+    "title": "Wayeb: Five Days at the Close of the Haab’",
+    "intro": "Wayeb is the five-day closing period of the 365-day Maya Haab’ calendar, following its eighteen twenty-day months. We mark it with a quiet household pause before 0 Pop begins the next cycle.",
+    "schedule": [
+      {
+        "time": "During the five days",
+        "activity": "Reflect and prepare",
+        "detail": "Take time together to remember the past cycle, tidy a shared space, and talk about what we hope to carry into the next. These are our household activities.",
+        "recipes": []
+      },
+      {
+        "time": "A quiet evening",
+        "activity": "Explore the Maya calendars",
+        "detail": "Use the Smithsonian calendar converter to compare the Haab’, Tzolk’in, and Long Count. Find the five Wayeb days and the following 0 Pop.",
+        "recipes": []
+      }
+    ],
+    "closing": "Calendar reference: Smithsonian NMAI’s GMT 584283 correlation. This Haab’ cycle repeats every 365 days; Gregorian dates shift after leap days. Maya communities follow different calendar traditions.",
+    "resources": [
+      {
+        "label": "Smithsonian NMAI — Maya Calendar System",
+        "url": "https://maya.nmai.si.edu/calendar/calendar-system"
+      },
+      {
+        "label": "Smithsonian NMAI — Maya Calendar Converter",
+        "url": "https://maya.nmai.si.edu/calendar/maya-calendar-converter"
+      }
+    ]
   }
 }

@@ -185,3 +185,15 @@ if not vacation_days or any(day - timedelta(days=1) not in thanksgiving_days for
 vacation = [e for e in vevents if str(e.get("SUMMARY")) == "National Lampoon’s Christmas Vacation"]
 if len(vacation) != 1 or str(vacation[0].get("URL")) != "https://watch.plex.tv/movie/christmas-vacation":
     raise SystemExit("Christmas Vacation must have one recurring entry linked to Plex")
+
+# Wayeb follows the uncorrected Haab’ cycle, including leap-year drift.
+wayeb = next(event for event in vevents if str(event.get("SUMMARY")) == "Wayeb")
+assert wayeb.decoded("DTEND") - wayeb.decoded("DTSTART") == timedelta(days=5)
+assert not wayeb.get("RRULE")
+for day in (date(2026, 3, 25), date(2027, 3, 25), date(2028, 3, 24), date(2035, 3, 23)):
+    assert ("Wayeb", day) in occurrences, f"Wayeb missing: {day}"
+for event in expanded:
+    if str(event.get("SUMMARY")) == "Wayeb":
+        start = start_day(event)
+        assert (263 + (start - date(2012, 12, 21)).days) % 365 == 360
+        assert event.decoded("DTEND") - event.decoded("DTSTART") == timedelta(days=5)
