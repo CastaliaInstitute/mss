@@ -2684,6 +2684,16 @@
         "recipes": []
       },
       {
+        "time": "1:00 PM (optional)",
+        "activity": "Bhagavad Gita Lunch",
+        "detail": "For a household observing Gita Jayanti without a vrata fast, gather for a sattvic Indian lunch and a reading of Bhagavad Gita 10.11, on the lamp of knowledge dispelling darkness. If fasting, retain the traditional later fast-breaking meal.",
+        "recipes": [
+          "khichdi",
+          "jaggery-sweets",
+          "cardamom-milk"
+        ]
+      },
+      {
         "time": "Late Afternoon",
         "activity": "Preparing for Evening Prayers and Feasting",
         "detail": "As the day progresses, gather your diyas (lamps) and begin preparing the satvik dishes for breaking your fast, ensuring everything is ready for the evening's devotion.",
@@ -3647,18 +3657,28 @@
   "Yalda Night": {
     "slug": "yalda-night",
     "title": "A Night of Light: Celebrating Yalda at Home",
-    "intro": "Prepare for the longest night of the year with warmth, delicious Persian flavors, and the timeless tradition of Yalda, celebrating the triumph of light over darkness. This agenda guides you through a cozy evening of feasting, poetry, and togetherness.",
+    "intro": "Prepare for the longest night of the year with warmth, delicious Persian flavors, and the timeless tradition of Yalda, celebrating the triumph of light over darkness. This agenda guides you through a cozy evening of feasting, poetry, and togetherness. For a lighter evening after a midday meal, the following schedule includes a duck fesenjān and pomegranate rice supper.",
     "schedule": [
       {
-        "time": "Late Afternoon",
-        "activity": "Setting the Yalda Sofreh",
-        "detail": "Begin preparing your home for the evening by setting a festive sofreh (spread) with pomegranates, watermelons, and candles. This creates a beautiful backdrop for the night's celebrations.",
-        "recipes": []
+        "time": "3:30 PM",
+        "activity": "Prepare the Duck and Yalda Sofreh",
+        "detail": "Use a fully thawed, refrigerated duck, portion into legs, breasts and wings, and grind the walnuts. Set the sofreh with pomegranates, watermelon and candles. If using a cold-water thaw, keep the duck sealed, change cold water every 30 minutes, and cook immediately after thawing.",
+        "recipes": [
+          "walnut-pomegranate-stew-fesenjan"
+        ]
+      },
+      {
+        "time": "4:00 PM",
+        "activity": "Begin Fesenjān",
+        "detail": "Brown the duck portions, reserve excess rendered fat, sauté onion and ground walnuts with turmeric and simmer the walnut sauce. At sunset light candles; around 5 PM add pomegranate molasses and begin braising the legs and wings.",
+        "recipes": [
+          "walnut-pomegranate-stew-fesenjan"
+        ]
       },
       {
         "time": "Early Evening (6:00 PM)",
         "activity": "Welcoming Drinks and Appetizers",
-        "detail": "As guests arrive or your family gathers, serve the refreshing pomegranate and rosewater cordial, accompanied by a vibrant spread of fresh herbs, feta, walnuts, beet yogurt, and marinated olives.",
+        "detail": "As guests arrive or your family gathers, serve the refreshing pomegranate and rosewater cordial, accompanied by a vibrant spread of fresh herbs, feta, walnuts, beet yogurt, and marinated olives. Alternatively, serve Persian black tea with lightly crushed cardamom and optional culinary rose petals or saffron alongside pistachios and dried fruit.",
         "recipes": [
           "pomegranate-and-rosewater-cordial",
           "fresh-herb-platter-with-feta-and-walnuts",
@@ -3667,9 +3687,15 @@
         ]
       },
       {
+        "time": "6:30–7:15 PM",
+        "activity": "Prepare Anār Polo with Tahdig",
+        "detail": "Rinse and soak 2 cups basmati rice for 30 minutes, then parboil in salted water until the grains are soft outside but firm inside. Drain; layer over thin potato slices in 3 tablespoons rendered duck fat or oil, drizzle saffron water, then cover and steam on low for 40–50 minutes. Fold in 1 cup pomegranate arils, 1/3 cup pistachios and 1/2 cup chopped fresh coriander before serving. Add duck breasts to the stew during the last 25–40 minutes; verify all poultry portions reach at least 165°F (74°C).",
+        "recipes": []
+      },
+      {
         "time": "Dinner Time (8:00 PM)",
         "activity": "The Grand Yalda Feast",
-        "detail": "Gather around the table for the main course, featuring rich fesenjān, savory tahchin, and a hearty okra stew, complemented by fresh Shirazi salad and warm barbari bread.",
+        "detail": "Serve duck fesenjān with Anār Polo (saffron pomegranate rice with pistachios) and golden potato tahdig at 8 PM. Balance the walnut-pomegranate sauce to taste and garnish with fresh pomegranate arils. Tahchin, okra stew, Shirazi salad and barbari bread remain alternative or additional dishes.",
         "recipes": [
           "walnut-pomegranate-stew-fesenjan",
           "saffron-rice-cake-with-barberries-and-chicken-tahchin",
@@ -3679,9 +3705,9 @@
         ]
       },
       {
-        "time": "Late Evening (10:00 PM)",
+        "time": "9:00 PM onward",
         "activity": "Storytelling and Sweet Delights",
-        "detail": "After dinner, settle in for storytelling and reading Hafez poetry. Enjoy the traditional Yalda fruits and a special mix of nuts and dried fruits for good fortune.",
+        "detail": "Read aloud from the Divān of Hafez and take turns with Fāl-e Hafez (poetry divination). Share pomegranates, watermelon, pistachios, dried fruit and Persian cardamom tea. Reflect on the shared theme of light overcoming darkness; Hafez's ghazal invoking Yalda night is particularly fitting.",
         "recipes": [
           "pomegranate-and-watermelon",
           "yalda-night-mixed-nuts-and-dried-fruits"
