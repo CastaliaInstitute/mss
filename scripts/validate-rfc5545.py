@@ -198,16 +198,11 @@ for event in expanded:
         assert (263 + (start - date(2012, 12, 21)).days) % 365 == 360
         assert event.decoded("DTEND") - event.decoded("DTSTART") == timedelta(days=5)
 
-# Las SanSe reserves four days ending on January’s third Sunday.
+# Las SanSe 2027 uses its specific festival dates, with no guessed recurrence.
 sanse_title = "Las SanSe — Fiestas de la Calle San Sebastián"
 sanse = next(event for event in vevents if str(event.get("SUMMARY")) == sanse_title)
-assert str(sanse.get("STATUS")) == "TENTATIVE"
-assert sanse.decoded("DTEND") - sanse.decoded("DTSTART") == timedelta(days=4)
-for day in (date(2027, 1, 14), date(2028, 1, 13), date(2030, 1, 17)):
-    assert (sanse_title, day) in occurrences, f"Las SanSe planning window missing: {day}"
-for event in expanded:
-    if str(event.get("SUMMARY")) == sanse_title:
-        start = start_day(event)
-        last_day = start + timedelta(days=3)
-        assert last_day.weekday() == 6 and 15 <= last_day.day <= 21
-        assert event.decoded("DTEND") - event.decoded("DTSTART") == timedelta(days=4)
+assert str(sanse.get("STATUS")) == "CONFIRMED"
+assert sanse.decoded("DTSTART") == date(2027, 1, 21)
+assert sanse.decoded("DTEND") == date(2027, 1, 25)
+assert not sanse.get("RRULE") and not sanse.get("RDATE")
+assert {day for title, day in occurrences if title == sanse_title} == {date(2027, 1, 21)}
