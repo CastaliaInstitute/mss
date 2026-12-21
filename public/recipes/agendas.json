@@ -4240,5 +4240,31 @@
         "url": "https://maya.nmai.si.edu/calendar/maya-calendar-converter"
       }
     ]
+  },
+  "Las SanSe — Fiestas de la Calle San Sebastián": {
+    "slug": "las-sanse",
+    "title": "Las SanSe — Fiestas de la Calle San Sebastián",
+    "intro": "Las SanSe brings music, dancing, artisans, and the famous cabezudos into the streets and plazas of Old San Juan. The festival is a joyful finale to Puerto Rico’s long Christmas season.",
+    "schedule": [
+      {
+        "time": "Thursday–Sunday · tentative planning window",
+        "activity": "Celebrate Las SanSe",
+        "detail": "Look for the Comparsa de los Cabezudos, live bands, dancing, and artisan markets. If attending in Puerto Rico, choose activities from the city’s official program once it is announced.",
+        "recipes": []
+      },
+      {
+        "time": "At home",
+        "activity": "A Puerto Rican festival evening",
+        "detail": "Listen to Puerto Rican music, dance together, and make colorful paper cabezudos inspired by the parade. Share favorite Puerto Rican foods as we bring our Christmas season to a close.",
+        "recipes": []
+      }
+    ],
+    "closing": "The calendar reserves the Thursday–Sunday window around January’s third weekend each year. These are tentative planning dates, not an announced city schedule; check the official dates and any opening-night activities before booking travel.",
+    "resources": [
+      {
+        "label": "Discover Puerto Rico — Las SanSe and other annual festivals",
+        "url": "https://www.discoverpuertorico.com/article/annual-festivals-puerto-rico"
+      }
+    ]
   }
 }

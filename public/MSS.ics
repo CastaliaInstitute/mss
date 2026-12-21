@@ -1854,4 +1854,24 @@ X-MSS-DATE-SOURCE:https://maya.nmai.si.edu/calendar/maya-calendar-conver
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:las-sanse@maybesomethingseasonal.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270118
+RRULE:FREQ=YEARLY;BYMONTH=1;BYDAY=TH;BYMONTHDAY=12,13,14,15,16,17,18
+SUMMARY:Las SanSe — Fiestas de la Calle San Sebastián
+LOCATION:Old San Juan\, Puerto Rico
+DESCRIPTION:Las SanSe is Old San Juan’s exuberant close to Puerto Rico
+ ’s Christmas season: the Comparsa de los Cabezudos (giant-headed para
+ de figures)\, live music\, dancing\, artisan markets\, and street food.
+  Our calendar reserves Thursday through Sunday of January’s third wee
+ kend as a tentative annual planning window\; confirm each year’s offi
+ cial dates and program before making travel plans.\nIcon: 🎭\nCategor
+ y: cultural
+URL:https://www.discoverpuertorico.com/article/annual-festivals-puerto-r
+ ico
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
