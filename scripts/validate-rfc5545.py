@@ -206,3 +206,11 @@ assert sanse.decoded("DTSTART") == date(2027, 1, 21)
 assert sanse.decoded("DTEND") == date(2027, 1, 25)
 assert not sanse.get("RRULE") and not sanse.get("RDATE")
 assert {day for title, day in occurrences if title == sanse_title} == {date(2027, 1, 21)}
+
+# Our Dondoyaki bonfire follows the last day of Las SanSe, not January 15.
+bonfire = next(event for event in vevents if str(event.get("SUMMARY")) == "Dondoyaki Bonfire")
+assert bonfire.decoded("DTSTART") == sanse.decoded("DTEND") == date(2027, 1, 25)
+assert bonfire.decoded("DTEND") == date(2027, 1, 26)
+assert str(bonfire.get("UID")) == "dondoyaki-bonfire@maybesomethingseasonal.com"
+assert not bonfire.get("RRULE") and not bonfire.get("RDATE")
+assert {day for title, day in occurrences if title == "Dondoyaki Bonfire"} == {date(2027, 1, 25)}

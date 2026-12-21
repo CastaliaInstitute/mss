@@ -171,22 +171,27 @@ TRANSP:TRANSPARENT
 X-IMAGE:/images/feast-of-the-ass-medieval-festival-celebrating-the-flight-into-egypt.png
 END:VEVENT
 BEGIN:VEVENT
+UID:dondoyaki-bonfire@maybesomethingseasonal.com
+X-MSS-ONE-OFF:TRUE
 DTSTAMP:20251104T055848Z
-DTSTART:20260115T070000Z
-DTEND:20260116T070000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
 SUMMARY:Dondoyaki Bonfire
-DESCRIPTION:History: Dondoyaki descends from Heian-period shrine rites that
-  respectfully retire shimenawa ropes\, daruma\, and calligraphy written du
- ring the New Year festivities.\nTraditions: Communities pile pine branches
-  and lucky charms into tall pyres\, send sparks skyward with communal pray
- ers\, and children roast lucky rice cakes in the embers.\nFeasting: Skewer
- ed mochi toasted over the flames\, sweet azuki bean soup\, and cups of war
- m amazake fortify neighbours against the cold night air.\nDay: Thursday\n\
- nIcon: 🔥\nCategory: cultural
+DESCRIPTION:Our household bonfire follows the close of Las SanSe: Monday
+  January 25 in 2027. Dates for later years will follow the announced La
+ s SanSe schedule.\nHistory: Dondoyaki descends from Heian-period shrine
+  rites that respectfully retire shimenawa ropes\, daruma\, and calligra
+ phy written during the New Year festivities.\nTraditions: Communities p
+ ile pine branches and lucky charms into tall pyres\, send sparks skywar
+ d with communal prayers\, and children roast lucky rice cakes in the em
+ bers.\nFeasting: Skewered mochi toasted over the flames\, sweet azuki b
+ ean soup\, and cups of warm amazake fortify neighbours against the cold
+  night air.\nIcon: 🔥\nCategory: cultural
 CATEGORIES:cultural
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-IMAGE:/images/japanese-new-year-tradition-of-burning-new-year-decorations.png
+X-IMAGE:/images/japanese-new-year-tradition-of-burning-new-year-decorati
+ ons.png
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20251104T055848Z
